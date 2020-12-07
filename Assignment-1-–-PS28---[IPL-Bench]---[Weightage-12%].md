@@ -26,4 +26,48 @@ class IPL:
 ```
 **Operations**
 
-1. def readInputfile(self, inputfile):  This function reads the input file inputPS28.txt containing the name of the franchises and associated players in one line. The name of the player and franchises should be separated by a slash.
+1. **def readInputfile(self, inputfile):**  This function reads the input file inputPS28.txt containing the name of the franchises and associated players in one line. The name of the player and franchises should be separated by a slash.
+
+`RR / Ben Stokes / Jaydev Unadkat / Sanju Samson / Jofra Archer / G Krishnappa`
+
+The function should create relevant vertices for the players and franchises and relevant edges to indicate the connection of a franchise and its players. Ensure that none of the players or franchises get repeated while creating the vertices of the graph. 
+
+1. **def displayAll(self):** This function displays the total number (count) of unique players and franchises entered through the input file. It should also list out the unique players and franchises. The output of this function should be pushed into **outputPS28.txt** file. The output
+format should be as mentioned below
+
+`
+--------Function displayAll--------
+Total no. of franchises: 10
+Total no. of players: 28
+List of franchises:
+RR
+KXIP
+KKR
+SRH
+MI
+CSK
+RCB
+DD
+GL
+RPS
+List of players:
+Ben Stokes
+Jaydev Unadkat
+Sanju Samson
+Jofra Archer
+`
+1. **def displayFranchises(self, player):**  This function displays all the franchises a particular player is associated with. The function reads the input franchise name from the file **promptsPS28.txt** where the search id is mentioned with the tag as shown below
+
+`findFranchise: Ben Stokes
+findFranchise: Robin Uthappa`
+
+The output of this function should be appended into **outputPS28.txt** file. If a franchise is not found, an appropriate message should be output to the file. The output format should be as mentioned below.
+
+`
+--------Function displayFranchises --------
+Player name: Ben Stokes
+List of Franchises:
+RR
+RPS (if franchise is not found display appropriate message)
+-----------------------------------------
+`
