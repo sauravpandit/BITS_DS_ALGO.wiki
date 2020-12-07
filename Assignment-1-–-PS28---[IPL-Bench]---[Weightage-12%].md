@@ -16,3 +16,11 @@ with only two franchises at max.
 1. Identify if two players are franchise buddies. Player A and Player B are considered to be franchise buddies if they have been associated with the same franchise (not necessarily at the same time or in the same year)
 1. Can two players A and B be connected such that there exists another player C where A and C are franchise buddies and C and B are franchise buddies.
 1. Perform an analysis for the questions above and give the running time in terms of n
+
+**The basic structure of the graph will be:**
+```python
+class IPL:
+  PlayerTeam = [] #list containing player and team
+  edges = [[], []] #matrix of edges/association
+
+```
