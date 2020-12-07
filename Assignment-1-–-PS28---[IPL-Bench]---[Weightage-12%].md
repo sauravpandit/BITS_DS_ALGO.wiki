@@ -63,12 +63,32 @@ findFranchise: Robin Uthappa`
 
 The output of this function should be appended into **outputPS28.txt** file. If a franchise is not found, an appropriate message should be output to the file. The output format should be as mentioned below.
 
-`
+```
 --------Function displayFranchises --------
+
 Player name: Ben Stokes
 List of Franchises:
 RR
 RPS (if franchise is not found display appropriate message)
------------------------------------------
+```
 
-`
+1. **def displayPlayers(self, franchise):** This function displays all the players associated with a franchise. The function reads the input franchise name from the file promptsPS28.txt where the search id is mentioned with the tag as shown below. 
+
+```listPlayers: RR
+listPlayers: SRH```
+
+The output of this function should be appended into **outputPS28.txt** file. If a player is not found, an appropriate message should be output to the file. The output format should be as mentioned below.
+
+```
+--------Function displayPlayers --------
+
+Franchise name: RR
+List of Players:
+Ben Stokes
+Jaydev Unadkat
+Sanju Samson
+Jofra Archer
+G Krishnappa (if player is not found, display appropriate message)
+
+================================================================
+```
