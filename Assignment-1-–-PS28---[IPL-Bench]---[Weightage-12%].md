@@ -24,3 +24,6 @@ class IPL:
   edges = [[], []] #matrix of edges/association
 
 ```
+**Operations**
+
+1. def readInputfile(self, inputfile):  This function reads the input file inputPS28.txt containing the name of the franchises and associated players in one line. The name of the player and franchises should be separated by a slash.
